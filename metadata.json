@@ -1,0 +1,6 @@
+{
+  "name": "NullRoute",
+  "description": "Rootless system-wide DNS ad and tracker blocker using a local on-device VPN tunnel, customizable filter lists, live DNS query monitor, and per-app bypass controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
